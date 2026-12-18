@@ -2,7 +2,7 @@
 
 Configure an in-app survey campaign from **Content** and **Styling** tabs and see it instantly in a **live mobile preview**. No save button, no refresh.
 
-**Live demo:** <add your deployed URL>  |  **Repo:** <add your GitHub URL>
+**Live demo:** https://survey-campaign-builder-gamma.vercel.app  |  **Repo:** https://github.com/palakshi310-cmd/survey-compaign-builder
 
 ## Tech stack
 React 18 · JavaScript (JSX) · Vite · plain CSS (design tokens) · lottie-web
